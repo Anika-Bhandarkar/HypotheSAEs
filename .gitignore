@@ -12,6 +12,7 @@ notebooks/testing_notebook.ipynb
 local_llm_experiments/results/*
 AGENTS.md
 llm_idiosyncrasy_data/*
+rsna_data/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
